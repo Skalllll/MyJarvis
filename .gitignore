@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+
+# Personal data
+*.db
+
+# Voice models (large, can be downloaded again)
+*.onnx
+*.onnx.json
